@@ -1,0 +1,25 @@
+{
+    "status": "success",
+    "message": "Token created successfully.",
+    "meta": {
+      "timestamp": "2026-05-06 23:55:12",
+      "request_id": "example-request-id",
+      "code": 1
+    },
+    "data": {
+      "token_string": "your_token_here",
+      "token_type": "time_limited",
+      "expire_date": "YYYY-MM-DD HH:MM:SS",
+      "status": "validation",
+      "verification_method": "email",
+      "firstname": "John",
+      "lastname": "Doe",
+      "email": "user@example.com",
+      "id_user": "user_xxxxxxxxx",
+      "user_level": "admin",
+      "last_login": "YYYY-MM-DD HH:MM:SS",
+      "id_merchant": 123456,
+      "merchantname": "Example Merchant",
+      "app": 102
+    }
+  }
